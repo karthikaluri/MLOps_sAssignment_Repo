@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Feast local databases (can be recreated via feast apply/materialize)
+data/*.db
+data/*.db-journal
+
+# OS files
+.DS_Store
+Thumbs.db
